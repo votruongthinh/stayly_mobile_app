@@ -26,6 +26,10 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Stayly cần quyền truy cập máy ảnh để bạn chụp và cập nhật ảnh đại diện.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Stayly cần quyền truy cập thư viện ảnh để bạn chọn và cập nhật ảnh đại diện.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
